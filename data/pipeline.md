@@ -163,6 +163,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc | Supabase | Engineering Manager - Data API
 
+- [ ] https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723 | Supabase | Software Engineer, Observability - Logging (Japan, Singapore)
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

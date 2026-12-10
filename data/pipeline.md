@@ -165,6 +165,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723 | Supabase | Software Engineer, Observability - Logging (Japan, Singapore)
 
+- [ ] https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc | Deepgram | Staff Product Manager, Billing, Identity & Marketplace
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

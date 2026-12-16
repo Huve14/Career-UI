@@ -167,6 +167,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc | Deepgram | Staff Product Manager, Billing, Identity & Marketplace
 
+- [ ] https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01 | Supabase | Product Lead - Analytics & OLAP
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

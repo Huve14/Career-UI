@@ -169,6 +169,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01 | Supabase | Product Lead - Analytics & OLAP
 
+- [ ] https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6 | Lovable | Technical Support Engineer (APAC)
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

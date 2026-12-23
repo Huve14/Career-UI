@@ -171,6 +171,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6 | Lovable | Technical Support Engineer (APAC)
 
+- [ ] https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29 | Deepgram | ML Ops/Infrastructure Engineer, Frontier Research
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

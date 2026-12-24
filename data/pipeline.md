@@ -173,6 +173,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29 | Deepgram | ML Ops/Infrastructure Engineer, Frontier Research
 
+- [ ] https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3 | LangChain | Senior Software Engineer, Database Reliability 
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->

@@ -175,6 +175,8 @@ Run `/career-ops pipeline` to process pending items.
 
 - [ ] https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3 | LangChain | Senior Software Engineer, Database Reliability 
 
+- [ ] https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b | LangChain | Senior Software Engineer,  Database Query Performance (SmithDB)
+
 ## Procesadas
 
 <!-- Evaluated jobs are moved here -->
